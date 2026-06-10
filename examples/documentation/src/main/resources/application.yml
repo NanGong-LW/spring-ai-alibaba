@@ -6,7 +6,7 @@ spring:
   ai:
     # DashScope 配置（阿里云百炼）
     dashscope:
-      api-key: ${DASHSCOPE_API_KEY:your-api-key}
+      api-key: sk-89ffe8f239ed45f1ab4aa36c19420dca
       chat:
         options:
           model: ${DASHSCOPE_MODEL:qwen-plus}
@@ -35,7 +35,7 @@ spring:
 
     mcp: # 结合Spring AI使用MCP的必须配置
       client: # 注入Spring AI MCP Client
-        enabled: true
+        enabled: false
         name: saa-mcp-client
         toolcallback:
           enabled: true
